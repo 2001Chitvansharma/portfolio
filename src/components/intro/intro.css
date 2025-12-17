@@ -1,82 +1,152 @@
-.intro{
-    height: calc(100vh-4rem);
-    width:100vw ;
-    max-width: 75rem;
-    margin: 0 auto;
-    overflow: hidden;
-}
-.chi{
-    position: absolute;
-    top: 15rem;
-    right: 0;
-    z-index: -1;
-    object-fit: cover;
-    margin-right: 2rem;
-    height: 70vh;
-    width:70vh;
-}
-.introContent{
-height: 100vh;
-width: 100vw;
-padding: 2rem;
-font-size: 3rem;
-font-weight: 700;
-display: flex;
-flex-direction: column;
-justify-content: center;
-}
-.hello{
-    font-size: 1.75rem;
-    font-weight: 100;
-}
-.introname{
-    color: yellow;
-}
-.intropara{
-    font-size: medium;
-    font-weight: 400;
-    letter-spacing: 2px;
-}
-.btn{
-    background: white;
-    margin: 1rem 0;
-    padding: 0.75rem 2rem;
-    border: none;
-    border-radius: 2rem;
-    font-size:xx-large;
-}
-.btnimg{
-object-fit: cover;
-margin-top: 2rem;
-margin: 0 0.25rem;
-height: 2rem;
-width: 2rem;
+
+.intro {
+  height: calc(100vh - 4rem);
+  width: 100vw;
+  max-width: 75rem;
+  margin: 0 auto;
+  overflow: hidden;
+
+  display: flex;                    /* SIDE BY SIDE */
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 0 2rem;
+  box-sizing: border-box;
 }
 
-@media screen and (max-width:840px){
-    .bg{
-        right: -10vw;
+/* =========================
+   LEFT SIDE — TEXT (60%)
+========================= */
+.introContent {
+  width: 60%;
+  padding: 2rem;
 
-    }
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
 
-    .introContent{
-        font-size: 10vw;
+  font-size: 3rem;
+  font-weight: 700;
 
-    }
-    .hello{
-        font-size: 4.5vw;
-
-    }
-
-}
-@media screen and (max-width:480px){
-    .bg{
-        right: -20vw;
-
-    }
+  animation: slideLeft 1s ease forwards;
 }
 
+.hello {
+  font-size: 1.75rem;
+  font-weight: 300;
+}
 
-    
+.introtext {
+  line-height: 1.2;
+}
 
+.introname {
+  background: linear-gradient(90deg, #ffdd00, #ff8800);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.intropara {
+  font-size: medium;
+  font-weight: 400;
+  letter-spacing: 2px;
+  margin-top: 1rem;
+}
+
+/* =========================
+   BUTTON
+========================= */
+.btn {
+  background: white;
+  margin-top: 1.5rem;
+  padding: 0.75rem 2rem;
+
+  border: none;
+  border-radius: 2rem;
+  font-size: 1.4rem;
+
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  width: fit-content;
+
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+}
+
+.btnimg {
+  height: 2rem;
+  width: 2rem;
+}
+
+/* =========================
+   RIGHT SIDE — IMAGE (40%)
+========================= */
+.chi {
+  width: 40%;
+  max-width: 380px;
+  aspect-ratio: 1 / 1;
+
+  border-radius: 50%;
+  object-fit: cover;
+
+  /* GRADIENT BORDER */
+  padding: 6px;
+  background: linear-gradient(135deg, #ff8800, #ffdd00, #ff0080);
+
+  animation: slideRight 1s ease forwards;
+}
+
+/* =========================
+   ANIMATIONS
+========================= */
+@keyframes slideLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-60px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideRight {
+  from {
+    opacity: 0;
+    transform: translateX(60px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* =========================
+   MOBILE RESPONSIVE
+========================= */
+@media screen and (max-width: 840px) {
+  .intro {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .introContent {
+    width: 100%;
+    font-size: 8vw;
+  }
+
+  .hello {
+    font-size: 4.5vw;
+  }
+
+  .chi {
+    width: 70%;
+    margin-top: 2rem;
+  }
+}
 

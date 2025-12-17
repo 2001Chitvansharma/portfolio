@@ -17,16 +17,47 @@ const Navbar = () => {
 
         {/* Desktop Menu */}
         <div className="desktop-menu">
-          <Link activeClass="active" to="intro" spy smooth offset={-100} duration={500} className="desktop-menu-list-item">Menu</Link>
-          <Link activeClass="active" to="skills" spy smooth offset={-100} duration={500} className="desktop-menu-list-item">Client</Link>
-          <Link activeClass="active" to="works" spy smooth offset={-100} duration={500} className="desktop-menu-list-item">About</Link>
-          <Link activeClass="active" to="clients" spy smooth offset={-100} duration={500} className="desktop-menu-list-item">Services</Link>
+          <Link
+            activeClass="active"
+            to="intro"
+            spy
+            smooth
+            offset={-100}
+            duration={500}
+            className="desktop-menu-list-item"
+          >
+            Menu
+          </Link>
+
+          <Link
+            activeClass="active"
+            to="skills"
+            spy
+            smooth
+            offset={-100}
+            duration={500}
+            className="desktop-menu-list-item"
+          >
+            Client
+          </Link>
+
+          <Link
+            activeClass="active"
+            to="services"
+            spy
+            smooth
+            offset={-100}
+            duration={500}
+            className="desktop-menu-list-item"
+          >
+            Services
+          </Link>
         </div>
 
-        {/* Contact Button with Image */}
+        {/* Contact Button */}
         <button
           className="desktop-btn"
-          onClick={() => document.getElementById('contact').scrollIntoView()}
+          onClick={() => document.getElementById('contact').scrollIntoView({ behavior: 'smooth' })}
         >
           <img src={contactimg} alt="contact" className="desktopmenuimg" />
           Contact Me
@@ -42,11 +73,57 @@ const Navbar = () => {
 
         {/* Mobile Dropdown Menu */}
         <div className="navMenu" style={{ display: showMenu ? 'flex' : 'none' }}>
-          <Link activeClass="active" to="intro" spy smooth offset={-100} duration={500} className="list-item" onClick={() => setShowMenu(false)}>Menu</Link>
-          <Link activeClass="active" to="skills" spy smooth offset={-100} duration={500} className="list-item" onClick={() => setShowMenu(false)}>Client</Link>
-          <Link activeClass="active" to="works" spy smooth offset={-100} duration={500} className="list-item" onClick={() => setShowMenu(false)}>About</Link>
-          <Link activeClass="active" to="clients" spy smooth offset={-100} duration={500} className="list-item" onClick={() => setShowMenu(false)}>Services</Link>
-          <Link activeClass="active" to="contact" spy smooth offset={-100} duration={500} className="list-item" onClick={() => setShowMenu(false)}>Contact</Link>
+          <Link
+            activeClass="active"
+            to="intro"
+            spy
+            smooth
+            offset={-100}
+            duration={500}
+            className="list-item"
+            onClick={() => setShowMenu(false)}
+          >
+            Menu
+          </Link>
+
+          <Link
+            activeClass="active"
+            to="skills"
+            spy
+            smooth
+            offset={-100}
+            duration={500}
+            className="list-item"
+            onClick={() => setShowMenu(false)}
+          >
+            Client
+          </Link>
+
+          <Link
+            activeClass="active"
+            to="services"
+            spy
+            smooth
+            offset={-100}
+            duration={500}
+            className="list-item"
+            onClick={() => setShowMenu(false)}
+          >
+            Services
+          </Link>
+
+          <Link
+            activeClass="active"
+            to="contact"
+            spy
+            smooth
+            offset={-100}
+            duration={500}
+            className="list-item"
+            onClick={() => setShowMenu(false)}
+          >
+            Contact
+          </Link>
         </div>
 
       </nav>
@@ -55,3 +132,4 @@ const Navbar = () => {
 };
 
 export default Navbar;
+

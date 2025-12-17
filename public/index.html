@@ -3,13 +3,50 @@
 
 <head>
   <meta charset="utf-8" />
-  <link rel="icon" href="%PUBLIC_URL%/favicon.ico" />
+
+  <!-- Dynamic Letter C Favicon -->
+  <script>
+    // Create a canvas to draw the letter
+    const canvas = document.createElement('canvas');
+    canvas.width = 64;
+    canvas.height = 64;
+    const ctx = canvas.getContext('2d');
+
+    // Background color
+    ctx.fillStyle = '#6366f1'; // purple background
+    ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+    // Draw letter "C"
+    ctx.fillStyle = 'white'; // letter color
+    ctx.font = 'bold 48px Poppins, sans-serif';
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    ctx.fillText('C', canvas.width / 2, canvas.height / 2);
+
+    // Convert canvas to data URL
+    const faviconURL = canvas.toDataURL('image/png');
+
+    // Create or update favicon
+    let link = document.querySelector("link[rel~='icon']");
+    if (!link) {
+      link = document.createElement('link');
+      link.rel = 'icon';
+      document.getElementsByTagName('head')[0].appendChild(link);
+    }
+    link.href = faviconURL;
+  </script>
+
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="theme-color" content="#000000" />
   <meta name="description" content="portfolio" />
 
-  <title>portfolio</title>
+  <!-- Tab Title -->
+  <title>Portfolio</title>
+
+  <!-- Custom Styles -->
   <link rel="stylesheet" href="./style.css">
+
+  <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
@@ -20,7 +57,6 @@
 <body>
   <noscript>You need to enable JavaScript to run this app.</noscript>
   <div id="root"></div>
-
 </body>
 
 </html>

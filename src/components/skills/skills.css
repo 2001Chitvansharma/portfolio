@@ -1,4 +1,3 @@
-/* ===== THEME ===== */
 :root {
   --bg: #ffffff;
   --card: #f9f9f9;
@@ -17,7 +16,6 @@
   }
 }
 
-/* ===== SECTION ===== */
 #skills {
   background: var(--bg);
   padding: 4rem 2rem;
@@ -26,7 +24,6 @@
   color: var(--text);
 }
 
-/* ===== HEADER CENTER ===== */
 .skills-header {
   display: flex;
   flex-direction: column;
@@ -35,7 +32,6 @@
   margin-bottom: 3.5rem;
 }
 
-/* ===== TITLE (PERFECT CENTER) ===== */
 .skilltitle {
   font-size: 2.6rem;
   font-weight: 600;
@@ -45,7 +41,6 @@
   width: fit-content;
 }
 
-/* CENTERED UNDERLINE */
 .skilltitle::after {
   content: '';
   position: absolute;
@@ -58,7 +53,6 @@
   transform: translateX(-50%);
 }
 
-/* ===== DESCRIPTION ===== */
 .skilldesc {
   margin-top: 1.5rem;
   max-width: 750px;
@@ -67,7 +61,6 @@
   color: var(--muted);
 }
 
-/* ===== HIGHLIGHT ===== */
 .highlight {
   position: relative;
   font-weight: 500;
@@ -91,7 +84,6 @@
   transform: scaleX(1);
 }
 
-/* ===== SKILL CARDS ===== */
 .skillbars {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
@@ -112,7 +104,6 @@
   box-shadow: 0 14px 35px rgba(0, 0, 0, 0.25);
 }
 
-/* ===== ICONS ===== */
 .skillicon {
   font-size: 2.8rem;
   flex-shrink: 0;
@@ -124,7 +115,6 @@
 .mongo { color: #4ade80; }
 .express { color: #cbd5e1; }
 
-/* ===== TEXT ===== */
 .skillbartext h2 {
   margin: 0 0 0.4rem;
   font-size: 1.2rem;
@@ -134,4 +124,10 @@
   margin: 0;
   font-size: 0.95rem;
   color: var(--muted);
+}
+
+@media (max-width: 768px) {
+  #skills {
+    background-color: #0f172a; 
+  }
 }

@@ -1,19 +1,13 @@
-
-
 .card-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr); /* 3 cards per row */
+  grid-template-columns: repeat(3, 1fr);
   padding-left: 14rem;
-  padding-right: 14rem; 
-  /* padding: 9rem; */
-  /* gap: 0.1rem; */
+  padding-right: 14rem;
   justify-items: center;
   margin-left: 2rem;
   margin-top: 5rem;
-  /* padding: 1rem; */
 }
 
-/* Card */
 .image-card {
   width: 100%;
   max-width: 240px;
@@ -29,7 +23,6 @@
   box-shadow: 0 10px 25px rgba(255, 255, 0, 0.25);
 }
 
-/* Image */
 .card-img {
   width: 100%;
   height: 120px;
@@ -38,7 +31,6 @@
   padding: 1rem;
 }
 
-/* Text content */
 .card-content {
   padding: 1rem;
 }
@@ -53,34 +45,16 @@
   color: #ccc;
   font-size: 0.9rem;
 }
-.services-section {
-  text-align: center;
-  margin-bottom: 2rem;
-}
 
-.services-title {
-    margin-top: 2rem;
-  font-size: 2rem;
-  color: #fff;
-  margin-bottom: 0.5rem;
-}
 
-.services-desc {
-  color: #bbb;
-  margin-top: 2rem;
-  font-size: 1rem;
-  max-width: 600px;
-  margin: 0 auto 2rem;
-}
-/* Section */
 .services-section {
   text-align: center;
   margin-bottom: 2.5rem;
 }
 
-/* Title */
 .services-title {
-  font-size: 2.2rem;
+  margin-top: 2rem;
+  font-size: 2rem;
   color: #fff;
   margin-bottom: 0.5rem;
 }
@@ -89,7 +63,6 @@
   color: #ffd700;
 }
 
-/* Animated line */
 .title-line {
   width: 80px;
   height: 3px;
@@ -110,7 +83,6 @@
   }
 }
 
-/* Description */
 .services-desc {
   color: #bbb;
   font-size: 1rem;
@@ -119,7 +91,6 @@
   line-height: 1.6;
 }
 
-/* Highlighted keywords */
 .highlight {
   color: #ffd700;
   font-weight: 500;
@@ -135,12 +106,6 @@
   height: 2px;
   background: rgba(255, 215, 0, 0.4);
 }
-.card-icon {
-  font-size: 3.2rem;
-  margin-top: 1.2rem;
-  color: #ffd700;
-  transition: transform 0.3s ease, filter 0.3s ease;
-}
 
 .card-icon {
   font-size: 3.2rem;
@@ -152,15 +117,26 @@
 .image-card:hover .card-icon {
   transform: scale(1.15);
   filter: brightness(1.3);
-}.card-icon svg {
+}
+.card-icon svg {
   color: inherit;
 }
 
 
-/* Responsive: 1 column on mobile */
+@media (max-width: 1024px) {
+  .card-grid {
+    grid-template-columns: repeat(2, 1fr);
+    padding-left: 4rem;
+    padding-right: 4rem;
+    margin-left: 0;
+  }
+}
+
 @media (max-width: 768px) {
   .card-grid {
     grid-template-columns: 1fr;
-    justify-items: center;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+    margin-left: 0;
   }
 }

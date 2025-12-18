@@ -8,7 +8,6 @@ import { Link } from 'react-scroll';
 const Intro = () => {
   return (
     <section className="intro" id="intro">
-      {/* LEFT SIDE — TEXT */}
       <div className="introContent">
         <span className="hello">Hello</span>
 
@@ -22,7 +21,6 @@ const Intro = () => {
           I am skilled and passionate <br /> about my work
         </p>
 
-        {/* HIRE ME → Contact */}
         <Link to="contact" smooth={true} duration={500} offset={-80}>
           <button className="btn">
             <img src={btnimg} alt="hire me" className="btnimg" />
@@ -31,7 +29,6 @@ const Intro = () => {
         </Link>
       </div>
 
-      {/* RIGHT SIDE — IMAGE */}
       <img src={chi} alt="profile" className="chi" />
     </section>
   );

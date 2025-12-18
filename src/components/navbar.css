@@ -26,7 +26,6 @@
     text-decoration: none;
 }
 
-/* ✅ Desktop Hover */
 .desktop-menu-list-item:hover {
     color: yellow;
     padding-bottom: 0.5rem;
@@ -56,7 +55,6 @@
     margin-right: 0.5rem;
 }
 
-/* ❌ Remove active yellow highlight */
 .active {
     color: inherit !important;
     border: none !important;
@@ -83,7 +81,6 @@
     cursor: pointer;
 }
 
-/* ✅ Mobile Hover Added */
 .list-item:hover {
     color: yellow;
     padding-bottom: 0.3rem;

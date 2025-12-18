@@ -6,7 +6,7 @@
   margin: 0 auto;
   overflow: hidden;
 
-  display: flex;                    /* SIDE BY SIDE */
+  display: flex;                    
   align-items: center;
   justify-content: space-between;
 
@@ -14,9 +14,6 @@
   box-sizing: border-box;
 }
 
-/* =========================
-   LEFT SIDE — TEXT (60%)
-========================= */
 .introContent {
   width: 60%;
   padding: 2rem;
@@ -53,9 +50,7 @@
   margin-top: 1rem;
 }
 
-/* =========================
-   BUTTON
-========================= */
+
 .btn {
   background: white;
   margin-top: 1.5rem;
@@ -83,9 +78,6 @@
   width: 2rem;
 }
 
-/* =========================
-   RIGHT SIDE — IMAGE (40%)
-========================= */
 .chi {
   width: 40%;
   max-width: 380px;
@@ -94,16 +86,12 @@
   border-radius: 50%;
   object-fit: cover;
 
-  /* GRADIENT BORDER */
   padding: 6px;
   background: linear-gradient(135deg, #ff8800, #ffdd00, #ff0080);
 
   animation: slideRight 1s ease forwards;
 }
 
-/* =========================
-   ANIMATIONS
-========================= */
 @keyframes slideLeft {
   from {
     opacity: 0;
@@ -126,9 +114,6 @@
   }
 }
 
-/* =========================
-   MOBILE RESPONSIVE
-========================= */
 @media screen and (max-width: 840px) {
   .intro {
     flex-direction: column;

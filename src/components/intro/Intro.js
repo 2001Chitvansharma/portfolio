@@ -1,7 +1,7 @@
 import React from 'react';
 import './intro.css';
 
-import chi from '../../assets/chitvan sharma.jpeg';
+import chi from '../../assets/chiiiiii.jpeg';
 import btnimg from '../../assets/image.png';
 import { Link } from 'react-scroll';
 

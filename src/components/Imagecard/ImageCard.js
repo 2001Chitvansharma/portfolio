@@ -6,7 +6,7 @@ import {
   SiMongodb,
   SiReact,
   SiJsonwebtokens,
-  SiDocker,
+  SiGithub,
 } from "react-icons/si";
 
 const ImageCard = () => {
@@ -16,7 +16,7 @@ const ImageCard = () => {
     { title: "React UI", desc: "Modern and responsive user interfaces", icon: <SiReact /> },
     { title: "MongoDB", desc: "Efficient NoSQL database architecture", icon: <SiMongodb /> },
     { title: "Authentication", desc: "JWT-based auth & role access control", icon: <SiJsonwebtokens /> },
-    { title: "Deployment", desc: "Github and Vercel-based deployments", icon: <SiDocker /> },
+    { title: "Deployment", desc: "Github and Vercel-based deployments", icon: <SiGithub /> },
   ];
 
   return (
